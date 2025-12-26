@@ -1,0 +1,308 @@
+# Webalizer V2.23-08 Incremental Data - 12/05/2023 09:31:44
+2023 12 5 9 31 44
+1780 404 10 33 37 9 20029003 430 34 0
+2 22 187 1 5
+25 7 171940 2 5 3
+642 118 14181517 3 115 9
+700 146 4076366 6 157 11
+389 128 975436 3 142 8
+24 5 623744 2 11 3
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+25 7 171940 5
+0 0 0 0
+0 0 0 0
+0 0 0 0
+0 0 0 0
+0 0 0 0
+0 0 0 0
+4 2 11277 4
+255 72 2543463 88
+78 9 3102075 26
+73 22 1189388 27
+147 47 2706098 37
+177 41 800933 35
+317 67 2164235 54
+169 30 1850193 37
+172 28 946594 50
+55 16 662895 9
+203 38 2637813 37
+95 20 1097153 18
+0 0 0 0
+10 5 144946 3
+0 0 0 0
+0 0 0 0
+0 0 0 0
+13
+0
+0
+404
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+6
+0
+0
+0
+0
+0
+12
+1151
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+192
+0
+0
+0
+0
+0
+# -urls- 
+/includes/css/main.css
+0 14 0 19142 0 0
+/info/isna.ir
+0 1 0 2446 0 0
+/info/pinpic.ir
+0 1 0 2448 0 0
+/api/info/time.ir
+0 1 0 169 0 0
+/includes/fonts/Estedad.woff2
+0 15 0 1824244 0 0
+/includes/css/fonts.css
+0 15 0 6564 0 0
+/info
+0 10 0 27310 0 0
+/info/TAMADKALA.COM
+0 1 0 2761 0 0
+/info/84.241.18.74
+0 2 0 5533 0 0
+/api/info/178.131.21.62
+0 4 0 2024 0 0
+/info/178.131.21.62
+0 2 0 5582 0 0
+/info/google.com
+0 28 0 86317 0 0
+/info/khamenei.ir
+0 22 0 59197 0 0
+/info/mahamax.com
+0 2 0 8549 0 0
+/api/info/bilal.ir
+0 5 0 2180 0 0
+/favicon.ico
+0 9 0 623 0 0
+/info/beautycode.ir
+0 1 0 2752 0 0
+/info/irna.ir
+0 2 0 4919 0 0
+/info/91.107.163.212
+0 1 0 2868 0 0
+/info/nanoclub.ir
+0 1 0 2747 0 0
+/api/info/google.com
+0 26 0 10618 0 0
+/info/tamadkala.com
+0 2 0 7018 0 0
+/info/bilal.ir
+0 37 0 88080 0 0
+/info/time.ir
+0 19 0 55122 0 0
+/api/test
+0 2 0 704 0 0
+/api/info/192.168.1.1
+0 1 0 488 0 0
+/clear-routes
+0 9 0 394 0 1
+/temporary-route
+0 10 0 3328 0 0
+/api/info/91.107.163.212
+0 2 0 976 0 0
+/includes/css/img/flags/ir.png
+0 15 0 9947 0 0
+/
+0 81 0 230597 18 4
+/info/farsnews.ir
+0 68 0 137321 0 0
+/info/digikala.com
+0 1 0 2461 0 0
+# End Of Table - urls
+# -sites- (monthly)
+5.106.177.148
+0 8 1 12849 2 1701388826
+/
+185.191.77.28
+0 10 6 147996 1 1701605592
+/
+86.109.32.131
+0 25 12 308331 1 1701534431
+-
+81.91.156.82
+0 17 6 159091 1 1701391380
+-
+185.153.185.218
+0 50 20 383541 4 1701679952
+-
+178.131.21.62
+0 24 8 176825 1 1701627570
+-
+91.107.163.212
+0 326 115 821319 7 1701767523
+-
+84.241.18.74
+0 1316 235 18011811 15 1701768702
+-
+2.189.63.193
+0 2 0 2366 1 1701590246
+/
+94.182.114.12
+0 2 1 4874 1 1701635974
+-
+# End Of Table - sites (monthly)
+# -sites- (daily)
+91.107.163.212
+0 9 3 17696 2 1701767523
+-
+84.241.18.74
+0 15 2 606048 1 1701768702
+-
+# End Of Table - sites (daily)
+# -referrers- 
+http://www.beta.ipchi.ir/info/time.ir
+0 11
+http://www.beta.ipchi.ir/info/google.com
+0 12
+https://beta.ipchi.ir/info/84.241.18.74
+0 12
+http://beta.ipchi.ir/includes/css/fonts.css
+0 6
+https://beta.ipchi.ir/info/bilal.ir
+0 184
+http://www.beta.ipchi.ir/info/khamenei.ir
+0 5
+https://beta.ipchi.ir/info/irna.ir
+0 11
+http://www.beta.ipchi.ir/info/tamadkala.com
+0 5
+http://beta.ipchi.ir/info/google.com
+0 2
+https://beta.ipchi.ir/info/TAMADKALA.COM
+0 3
+https://beta.ipchi.ir/info/tamadkala.com
+0 4
+https://beta.ipchi.ir/info/digikala.com
+0 5
+http://www.beta.ipchi.ir/includes/css/fonts.css
+0 1
+https://beta.ipchi.ir/includes/css/main.css
+0 8
+http://www.beta.ipchi.ir/info/farsnews.ir
+0 3
+https://beta.ipchi.ir/info/beautycode.ir
+0 6
+https://beta.ipchi.ir/temporary-route
+0 1
+- (Direct Request)
+0 352
+http://www.beta.ipchi.ir/info/bilal.ir
+0 4
+http://www.beta.ipchi.ir/
+0 9
+http://beta.ipchi.ir/api/info/
+0 1
+https://beta.ipchi.ir/info/google.com
+0 106
+https://beta.ipchi.ir/info/isna.ir
+0 7
+https://beta.ipchi.ir/info/91.107.163.212
+0 4
+https://beta.ipchi.ir/info/time.ir
+0 73
+https://beta.ipchi.ir/includes/css/fonts.css
+0 8
+http://beta.ipchi.ir/
+0 57
+http://beta.ipchi.ir/includes/css/main.css
+0 6
+https://beta.ipchi.ir/info/nanoclub.ir
+0 6
+http://www.beta.ipchi.ir/includes/css/main.css
+0 1
+https://beta.ipchi.ir/info/pinpic.ir
+0 7
+https://beta.ipchi.ir/info/farsnews.ir
+0 288
+https://beta.ipchi.ir/
+0 439
+https://beta.ipchi.ir/clear-routes
+0 1
+http://www.beta.ipchi.ir/info/mahamax.com
+0 3
+https://beta.ipchi.ir/info/khamenei.ir
+0 117
+https://beta.ipchi.ir/info/178.131.21.62
+0 12
+# End Of Table - referrers
+# -agents- 
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+0 329
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+0 8
+curl/8.2.1
+0 3
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36
+0 9
+PostmanRuntime/7.29.2
+0 103
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+0 1318
+curl/7.75.0
+0 7
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/86.0.4240.198 Safari/537.36
+0 1
+curl/7.29.0
+0 2
+# End Of Table - agents
+# -search strings- 
+# End Of Table - search strings
+# -usernames- 
+# End Of Table - usernames
